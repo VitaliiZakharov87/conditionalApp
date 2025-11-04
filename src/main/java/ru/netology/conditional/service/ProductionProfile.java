@@ -1,8 +1,9 @@
 package ru.netology.conditional.service;
 
 public class ProductionProfile implements SystemProfile {
+    public static final String MSG_PROD = "Current profile is production";
     @Override
     public String getProfile() {
-        return "Current profile is production";
+        return MSG_PROD;
     }
 }
